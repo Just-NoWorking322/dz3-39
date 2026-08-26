@@ -7,4 +7,6 @@ venv/
 .idea/
 .vscode/
 media/
+staticfiles/
 *.log
+data/

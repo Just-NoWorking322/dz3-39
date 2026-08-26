@@ -5,7 +5,14 @@ from .models import Course, Lesson
 class CourseSerializer(serializers.ModelSerializer):
     class Meta:
         model = Course
-        fields = ('id', 'description', 'students_count', 'is_published', 'link')
+        fields = (
+            'id',
+            'title',
+            'description',
+            'students_count',
+            'is_published',
+            'link',
+        )
         read_only_fields = ('id',)
 
 
